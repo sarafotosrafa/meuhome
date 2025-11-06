@@ -1,0 +1,91 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+.foto {
+    width: 400px;
+    padding: 20px;
+    border-radius: 80px;
+    align-items: center;
+    justify-content: center;
+}
+
+#img {
+    width: 500px;
+    border-radius: 70px;
+    display: block;
+    justify-content: center;
+    max-width: 300%;
+    height: auto;
+}
+
+#site {
+    min-height: 100svh;
+    background: linear-gradient(90deg, rgb(243, 151, 151), rgb(245, 127, 229));
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    display: flex;
+    flex-direction: column;
+}
+
+#cabeçalho {
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    background: rgba(235, 187, 247, 0.75);
+    border-bottom: 100px;
+    padding: 12px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+#logo {
+    font-size: 2.5em;
+    margin: 0;
+}
+
+.destaque {
+    color: yellow;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 15px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+.bloco {
+    background-color: rgba(179, 22, 22, 0.26);
+    padding: 100px;
+    margin-bottom: 200px;
+    border-radius: 30px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.75);
+}
+
+.lista {
+    width: 100%;
+    padding: 100px;
+    margin-bottom: 100px;
+    justify-content: center;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+#Inicio {
+    display: flex;
+    flex-direction: column;
+    align-items: center; /* Centraliza horizontalmente */
+    justify-content: center;
+    padding: 40px 20px;
+    text-align: center;
+}
+
+#Inicio h2{
+    margin-bottom: 30px;
+    font-size: 2em;
+}
